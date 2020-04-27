@@ -9,3 +9,4 @@
 
 
 * ### [_Introduction to the project_](https://github.com/roipinto/YeshTikva/wiki/Introductions)
+* ### [_Requirments_](https://github.com/roipinto/YeshTikva/wiki/Requirments)
