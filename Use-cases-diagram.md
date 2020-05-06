@@ -1,4 +1,4 @@
-<a href="https://ibb.co/nnHhkh5"><img src="https://i.ibb.co/F0SG7Gj/use-case.jpg" alt="use-case" border="0"></a>
+<a href="https://ibb.co/LChKL2n"><img src="https://i.ibb.co/THqyVFm/use-cases-diagram-2.jpg" alt="use-cases-diagram-2" border="0"></a>
 ## USE CASE #1:
 
 **Name**: Log In
