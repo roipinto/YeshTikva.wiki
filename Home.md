@@ -11,3 +11,4 @@
 * ### [_Introduction to the project_](https://github.com/roipinto/YeshTikva/wiki/Introductions)
 * ### [_Requirments_](https://github.com/roipinto/YeshTikva/wiki/Requirments)
 * ### [_Use case diagram_](https://github.com/roipinto/YeshTikva/wiki/Use-cases-diagram)
+* ### [_risk managment table_](https://github.com/roipinto/YeshTikva/wiki/risk-managment-table)
