@@ -1,5 +1,5 @@
 ## architecture
-<a href="https://ibb.co/G7RqSHB"><img src="https://i.ibb.co/LS137Nb/architecture-2.jpg" alt="architecture-2" border="0"></a>
+<a href="https://ibb.co/k9C4Z1J"><img src="https://i.ibb.co/jWXytRz/architecture-3.jpg" alt="architecture-3" border="0"></a>
 
 
 ## UML diagram:
